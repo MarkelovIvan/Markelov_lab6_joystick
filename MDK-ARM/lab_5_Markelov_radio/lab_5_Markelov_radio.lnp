@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp.sp
+"lab_5_markelov_radio\startup_stm32f411xe.o"
+"lab_5_markelov_radio\main.o"
+"lab_5_markelov_radio\stm32f4xx_it.o"
+"lab_5_markelov_radio\stm32f4xx_hal_msp.o"
+"lab_5_markelov_radio\stm32f4xx_hal_adc.o"
+"lab_5_markelov_radio\stm32f4xx_hal_adc_ex.o"
+"lab_5_markelov_radio\stm32f4xx_ll_adc.o"
+"lab_5_markelov_radio\stm32f4xx_hal_rcc.o"
+"lab_5_markelov_radio\stm32f4xx_hal_rcc_ex.o"
+"lab_5_markelov_radio\stm32f4xx_hal_flash.o"
+"lab_5_markelov_radio\stm32f4xx_hal_flash_ex.o"
+"lab_5_markelov_radio\stm32f4xx_hal_flash_ramfunc.o"
+"lab_5_markelov_radio\stm32f4xx_hal_gpio.o"
+"lab_5_markelov_radio\stm32f4xx_hal_dma_ex.o"
+"lab_5_markelov_radio\stm32f4xx_hal_dma.o"
+"lab_5_markelov_radio\stm32f4xx_hal_pwr.o"
+"lab_5_markelov_radio\stm32f4xx_hal_pwr_ex.o"
+"lab_5_markelov_radio\stm32f4xx_hal_cortex.o"
+"lab_5_markelov_radio\stm32f4xx_hal.o"
+"lab_5_markelov_radio\stm32f4xx_hal_exti.o"
+"lab_5_markelov_radio\stm32f4xx_hal_uart.o"
+"lab_5_markelov_radio\system_stm32f4xx.o"
+--library_type=microlib --strict --scatter "lab_5_Markelov_radio\lab_5_Markelov_radio.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "lab_5_Markelov_radio.map" -o lab_5_Markelov_radio\lab_5_Markelov_radio.axf
